@@ -1,0 +1,146 @@
+#cco-rows .cco-grip{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border:0;background:transparent;color:#50575e;cursor:grab;border-radius:4px;font-size:30px;line-height:1;padding:0;touch-action:none}
+#cco-rows .cco-grip:hover,#cco-rows .cco-grip:focus-visible{background:#e5e5e5;color:#2271b1;outline:2px solid #2271b1}
+#cco-rows .cco-dragging{background:#fff;box-shadow:0 5px 16px #0003;position:relative;z-index:10;cursor:grabbing}
+#cco-rows .cco-dragging .cco-grip{cursor:grabbing}
+#cco-rows .cco-placeholder td{background:#eaf3fa;border:2px dashed #72aee6;box-sizing:border-box}
+#cco-rows td{vertical-align:middle}
+#cco-type-form,#cco-config{max-width:100%;min-width:0}
+#cco-type-form{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+#cco-config select,#cco-type-form select{max-width:100%}
+#cco-settings-table input{max-width:100%;box-sizing:border-box}
+#cco-settings-table td{overflow-wrap:anywhere}
+#cco-config p{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#cco-rows .cco-display{display:grid;gap:5px;margin-top:8px;font-weight:400;font-size:12px}
+#cco-rows .cco-display label{display:grid;gap:2px}
+#cco-rows .cco-display label[hidden]{display:none}
+#cco-rows .cco-display select{width:100%;max-width:230px;font-size:12px}
+
+#cco-config #cco-width-warning[hidden]{display:none}
+
+#cco-preview .cco-preview-table th{position:relative;overflow-wrap:anywhere;padding:8px 10px}
+#cco-preview .cco-column-title{border:0;background:transparent;color:inherit;font:inherit;text-align:left;padding:0;cursor:pointer;max-width:100%;overflow-wrap:anywhere}
+#cco-preview .cco-selected{background:#e5e5e5!important}
+#cco-preview .cco-resize{position:absolute;top:0;bottom:0;width:8px;cursor:col-resize;touch-action:none;z-index:2}
+#cco-preview .cco-resize-left{left:0}#cco-preview .cco-resize-right{right:0}
+#cco-preview .cco-resize:hover,#cco-preview .cco-resize:focus-visible,#cco-preview .cco-selected .cco-resize{background:#a7aaad55}
+#cco-preview .cco-resizing{user-select:none;cursor:col-resize}
+#cco-preview td{overflow-wrap:anywhere}#cco-preview td img{max-width:100%;height:auto}
+
+#cco-rows .cco-inactive td:nth-child(2){color:#646970}
+#cco-rows .cco-inactive .cco-display{display:none}
+#cco-rows .cco-inactive td:nth-child(3){opacity:.7}
+
+.cco-section-heading{display:flex;align-items:center;flex-wrap:wrap;gap:12px}.cco-table-scroll{overflow-x:auto;max-width:100%}#cco-settings-table{width:100%;min-width:780px}#cco-rows tr[hidden]{display:none!important}#cco-rows .cco-display{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0}#cco-rows .cco-display label{display:flex;align-items:center;gap:5px;flex-wrap:wrap}#cco-rows .cco-display select{width:auto;max-width:180px}#cco-rows .cco-display label[hidden]{display:none}#cco-rows .cco-grip{height:30px;width:32px}#cco-settings-table th:first-child{width:65px}#cco-settings-table th:nth-child(3){width:20%}#cco-settings-table th:nth-child(4){width:35%}#cco-settings-table td:nth-child(3) input{width:100%}
+
+/* Stripe only displayed rows, independent of hidden metadata. */
+#cco-settings-table #cco-rows tr{background:#fff}
+#cco-settings-table #cco-rows tr.cco-stripe{background:#f6f7f7}
+#cco-settings-table #cco-rows td{padding:5px 10px;vertical-align:middle}
+#cco-rows td:nth-child(3) input,#cco-rows .cco-display select{height:30px;min-height:30px;line-height:28px;box-sizing:border-box;margin:0;font-size:13px}
+#cco-rows .cco-display label{align-items:center}
+.cco-profile-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:5px}
+.cco-profile-actions .cco-delete{color:#b32d2e}
+#cco-profile-form [hidden]{display:none!important}
+
+/* Allocate the widest column to display controls. */
+#cco-settings-table{table-layout:fixed;min-width:900px}
+#cco-settings-table th:nth-child(1){width:3%}
+#cco-settings-table th:nth-child(2){width:17%}
+#cco-settings-table th:nth-child(3){width:15%}
+#cco-settings-table th:nth-child(4){width:53%}
+#cco-settings-table th:nth-child(5){width:7%}
+#cco-settings-table th:nth-child(6){width:5%}
+#cco-settings-table th{box-sizing:border-box;overflow-wrap:anywhere}
+#cco-rows .cco-display label{flex-wrap:nowrap;white-space:nowrap;min-width:0}
+#cco-rows .cco-display select{max-width:160px;width:auto}
+#cco-rows .cco-display{gap:6px 10px}
+
+.cco-active-profile{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.cco-active-profile select{min-width:180px}
+
+.cco-overview #cco-type,.cco-overview #cco-active-profile{width:180px;min-width:0;max-width:100%}
+.cco-overview .cco-overview-section{border-top:1px solid #dcdcde;padding-top:20px;margin-top:24px}
+.cco-overview .cco-profile-table strong{font-weight:600}
+.cco-overview .cco-profile-table .description{font-weight:400}
+.cco-create-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:5px}
+.cco-create-row input{max-width:100%;margin:0}
+
+.cco-overview-heading{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.cco-overview-heading h2{margin:0}
+.cco-overview-heading .page-title-action{top:0;margin:0;cursor:pointer}
+#cco-profile-panel[hidden]{display:none!important}
+#cco-profile-panel{margin:12px 0 18px;padding:12px;border:1px solid #dcdcde;background:#fff}
+#cco-profile-panel h2{margin:0 0 8px}
+
+.cco-profile-table .row-actions{display:block;position:relative;left:0;visibility:hidden;margin-top:5px;color:#646970}
+.cco-profile-table tr:hover .row-actions,.cco-profile-table tr:focus-within .row-actions{visibility:visible}
+.cco-profile-table .row-actions{visibility:visible;opacity:0}
+.cco-profile-table tr:hover .row-actions,.cco-profile-table tr:focus-within .row-actions{opacity:1}
+@media (hover:none),(pointer:coarse){.cco-profile-table .row-actions{opacity:1}}
+.cco-trash{margin-top:16px}.cco-trash summary{cursor:pointer;color:#2271b1;margin-bottom:8px}
+
+.cco-overview .cco-profile-name{width:38%}
+.cco-overview .cco-profile-count{width:65px}
+.cco-overview .cco-profile-columns{overflow-wrap:anywhere;line-height:1.6}
+
+.cco-editor-selectors{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+.cco-editor-selectors select{min-width:160px}
+.cco-editor-section{margin-top:20px;border-top:1px solid #dcdcde;padding-top:10px}
+#cco-add-panel{background:#fff;border:1px solid #dcdcde;padding:12px;margin:8px 0}
+#cco-add-panel[hidden]{display:none}
+#cco-available{max-height:300px;overflow:auto;margin-bottom:12px}
+.cco-available-row{display:flex;justify-content:space-between;gap:12px;padding:8px;border-bottom:1px solid #dcdcde}
+.cco-editor #cco-settings-table{min-width:0;table-layout:auto}
+.cco-editor #cco-settings-table th:first-child{width:75px}
+.cco-editor #cco-settings-table th:nth-child(2){width:35%}
+.cco-editor #cco-settings-table th:nth-child(3){width:auto}
+.cco-editor #cco-rows td:nth-child(3) input{width:auto;max-width:100%}
+.cco-field-detail{padding:10px 0;display:grid;gap:10px}
+.cco-field-detail>label{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.cco-remove{color:#b32d2e!important}
+
+/* Compact editor controls, using native WordPress inputs and row actions. */
+.cco-editor #cco-settings-table{table-layout:fixed;min-width:650px}
+.cco-editor #cco-settings-table th:first-child{width:42px}
+.cco-editor #cco-settings-table th:nth-child(2){width:25%}
+.cco-editor #cco-settings-table th:nth-child(3){width:23%}
+.cco-editor #cco-settings-table th:nth-child(4){width:auto}
+.cco-editor #cco-rows td:nth-child(3) input{width:100%}
+#cco-rows .cco-field-actions{position:relative;left:0;visibility:visible;opacity:0}
+#cco-rows tr:hover .cco-field-actions,#cco-rows tr:focus-within .cco-field-actions{opacity:1}
+@media (hover:none),(pointer:coarse){#cco-rows .cco-field-actions{opacity:1}}
+#cco-field-search{width:min(100%,420px)}
+#cco-available td strong{margin-right:12px}
+#cco-direction[hidden],#cco-rows .cco-display [hidden]{display:none!important}
+.cco-editor-selectors{border-bottom:1px solid #dcdcde;padding-bottom:20px;margin-bottom:16px}
+#cco-preview .check-column{padding:8px 0 0;text-align:center;vertical-align:top}
+#cco-preview .check-column input[type=checkbox]{width:16px;height:16px;min-width:16px;margin:0;pointer-events:none}
+
+/* Compact available-field picker and overview proportions. */
+.cco-overview .cco-profile-name{width:30%}
+.cco-overview .cco-profile-count{width:7%}
+#cco-add-panel{box-sizing:border-box;width:100%;max-width:none}
+#cco-add-panel h3{margin:0 0 12px}
+#cco-available{max-height:420px;margin-bottom:0}
+#cco-available table{table-layout:fixed}
+#cco-available th:first-child{width:50%}
+#cco-available th:nth-child(2){width:50%}
+#cco-available td{overflow-wrap:anywhere;vertical-align:top}
+#cco-available thead th{position:sticky;top:0;background:#fff;z-index:1}
+
+/* Native-style available field row actions and sortable headers. */
+#cco-available .cco-field-actions{position:relative;left:0;visibility:visible;opacity:0}
+#cco-available tr:hover .cco-field-actions,#cco-available tr:focus-within .cco-field-actions{opacity:1}
+@media (hover:none),(pointer:coarse){#cco-available .cco-field-actions{opacity:1}}
+#cco-available th .cco-available-sort{display:inline-flex;align-items:center;gap:6px;padding:8px 10px;text-decoration:none}
+#cco-available th{padding:0}
+#cco-available .cco-sort-indicator{font-size:10px;color:#646970}
+
+/* General settings: compact technical table and consistent section separators. */
+.cco-general .cco-general-section{border-top:1px solid #dcdcde;margin-top:20px;padding-top:8px}
+
+.cco-editor #cco-settings-table .cco-filter-setting{width:64px;text-align:center;vertical-align:middle}.cco-filter-setting input{margin:0}
+
+
+.cco-editor #cco-settings-table th:last-child{width:112px;white-space:nowrap}.cco-editor #cco-settings-table td:last-child select{width:100%;min-width:100px}.cco-editor #cco-settings-table th:nth-child(2){width:22%}.cco-editor #cco-settings-table th:nth-child(3){width:20%}
+.cco-editor #cco-settings-table th:last-child{width:132px;text-align:center}.cco-editor #cco-settings-table td:last-child{text-align:center;vertical-align:middle}.cco-editor #cco-settings-table td:last-child select{width:112px;min-width:112px;max-width:100%}.cco-editor #cco-settings-table .cco-filter-setting{text-align:center;vertical-align:middle}

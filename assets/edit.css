@@ -1,0 +1,10 @@
+.cco-edit-icon{display:inline-block;margin-left:5px;padding:0;border:0;background:none;color:#2271b1;cursor:pointer;vertical-align:middle;text-decoration:none}.cco-edit-icon .dashicons{font-size:15px;width:16px;height:16px;line-height:16px}.cco-edit-icon[hidden],.cco-cell-value[hidden]{display:none}.cco-inline-panel{display:flex;flex-wrap:wrap;gap:4px;align-items:center}.cco-inline-panel input{width:100%;min-width:0}.cco-inline-error{color:#b32d2e;width:100%}
+
+.cco-inline-panel select{width:100%;max-width:100%}.cco-inline-panel select[multiple]{min-height:100px}.column-title .cco-edit-icon{vertical-align:baseline}
+.cco-edit-line{display:flex;align-items:flex-start;gap:6px;justify-content:space-between;width:100%}.cco-edit-line[hidden]{display:none}.cco-edit-line .cco-cell-value{flex:1;min-width:0;overflow-wrap:anywhere}.cco-edit-line .cco-edit-icon{flex:0 0 16px;margin:0 0 0 auto}.cco-term-choices{width:100%;max-height:160px;overflow:auto;min-width:0;border:1px solid #dcdcde;padding:5px;box-sizing:border-box}.cco-term-choices label{display:flex;align-items:center;gap:5px;padding:3px}.cco-inline-panel .cco-term-choices input{width:1rem;min-width:1rem;margin:0}
+
+/* Fixed icon lane, inset from the next column; preserve native row actions. */
+.cco-edit-line{box-sizing:border-box;padding-inline-end:12px;gap:8px}.cco-edit-line .cco-cell-value{flex:1 1 auto}.column-title .cco-edit-line{display:flex}.cco-edit-line[hidden]{display:none}
+
+/* Compact icon lane, retain room for native date text. */
+.cco-edit-line{padding-inline-end:2px;gap:4px}.column-date .cco-edit-line .cco-cell-value{overflow-wrap:normal;word-break:normal}.column-date:has(.cco-edit-line){min-width:105px}

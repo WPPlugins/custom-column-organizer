@@ -1,0 +1,670 @@
+# Dutch (Netherlands) translations for Custom Column Organizer.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the Custom Column
+# Organizer project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Custom Column Organizer 1.0.69\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-05 09:06+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl_NL\n"
+"Language-Team: nl_NL <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Title"
+msgstr "Titel"
+
+msgid "Author"
+msgstr "Auteur"
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Comments"
+msgstr "Reacties"
+
+msgid "Featured image"
+msgstr "Uitgelichte afbeelding"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "ID"
+msgstr "ID"
+
+msgid "Excerpt"
+msgstr "Samenvatting"
+
+msgid "Uploaded to"
+msgstr "Geüpload naar"
+
+msgid "Image preview"
+msgstr "Afbeelding bekijken"
+
+msgid "Close"
+msgstr "Sluiten"
+
+msgid "Previous image"
+msgstr "Vorige afbeelding"
+
+msgid "Next image"
+msgstr "Volgende afbeelding"
+
+msgid "The image could not be loaded."
+msgstr "De afbeelding kon niet worden geladen."
+
+msgid "Enlarge image"
+msgstr "Afbeelding vergroten"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "No"
+msgstr "Nee"
+
+msgid "Standard"
+msgstr "Standaard"
+
+msgid "Export CSV"
+msgstr "CSV exporteren"
+
+msgid "Unable to export CSV."
+msgstr "CSV exporteren is niet gelukt."
+
+msgid "Column Layouts"
+msgstr "Kolomindelingen"
+
+msgid "Edit Columns"
+msgstr "Bewerk kolommen"
+
+msgid "General Settings"
+msgstr "Algemene instellingen"
+
+msgid "Access denied."
+msgstr "Geen toegang."
+
+msgid "Unavailable: "
+msgstr "Niet beschikbaar: "
+
+msgid "Menu position saved."
+msgstr "Menupositie opgeslagen."
+
+msgid "Menu position"
+msgstr "Menupositie"
+
+msgid "Place CCO directly below:"
+msgstr "Plaats CCO direct onder:"
+
+msgid "Default WordPress position"
+msgstr "Standaard WordPress-positie"
+
+msgid "Save menu position"
+msgstr "Menupositie opslaan"
+
+msgid "Applies to this website, independently of column layouts."
+msgstr "Geldt voor deze website, onafhankelijk van de kolomindelingen."
+
+msgid "Technical information"
+msgstr "Technische informatie"
+
+msgid "Component"
+msgstr "Onderdeel"
+
+msgid "Version"
+msgstr "Versie"
+
+msgid "Inactive"
+msgstr "Niet actief"
+
+msgid ""
+"Duplicate fields in this layout. Go back and remove the duplicate "
+"selection."
+msgstr ""
+"Dubbele velden in deze indeling. Ga terug en verwijder de dubbele "
+"selectie."
+
+msgid "Admin Columns is active: CCO layouts are paused."
+msgstr "Admin Columns actief: CCO-indelingen gepauzeerd."
+
+msgid "Post type"
+msgstr "Berichttype"
+
+msgid "Show technical post types"
+msgstr "Toon ook technische berichttypen"
+
+msgid "Column layout to edit"
+msgstr "Te bewerken kolomindeling"
+
+msgid "Duplicate fields in the saved layout: "
+msgstr "Dubbele velden in de opgeslagen indeling: "
+
+msgid ". The preview shows each field once. Saving confirms this correction."
+msgstr ". De preview toont elk veld eenmaal. Opslaan bevestigt deze correctie."
+
+msgid "Reset all widths to automatic"
+msgstr "Alle breedtes automatisch"
+
+msgid ""
+"Up to three records. Drag column borders or double-click the title for "
+"automatic width."
+msgstr ""
+"Maximaal drie records. Versleep kolomgrenzen of dubbelklik op de titel "
+"voor automatische breedte."
+
+msgid "Default sorting"
+msgstr "Standaardsortering"
+
+msgid "Ascending"
+msgstr "Oplopend"
+
+msgid "Descending"
+msgstr "Aflopend"
+
+msgid "Selected columns"
+msgstr "Geselecteerde kolommen"
+
+msgid "Add columns"
+msgstr "Kolommen toevoegen"
+
+msgid "Available columns"
+msgstr "Beschikbare kolommen"
+
+msgid "Search for a field"
+msgstr "Zoek een veld"
+
+msgid "Search for a field…"
+msgstr "Zoek een veld…"
+
+msgid "Show technical fields"
+msgstr "Toon ook technische velden"
+
+msgid "Show other meta fields"
+msgstr "Toon ook overige metavelden"
+
+msgid "Drag rows to reorder them. Hidden columns retain their settings."
+msgstr ""
+"Versleep de rijen om de volgorde te wijzigen. Verborgen kolommen behouden"
+" hun instellingen."
+
+msgid "Order"
+msgstr "Volgorde"
+
+msgid "Field"
+msgstr "Veld"
+
+msgid "Column title"
+msgstr "Kolomtitel"
+
+msgid "Display options"
+msgstr "Weergaveopties"
+
+msgid "Edit"
+msgstr "Bewerken"
+
+msgid ""
+"Use Inline only for fields that can be changed independently. Choose Full"
+" Editor for fields linked to other fields or processes."
+msgstr ""
+"Gebruik Inline uitsluitend voor zelfstandig te wijzigen velden. Kies Via "
+"editor bij samenhang met andere velden of processen."
+
+msgid "Save layout"
+msgstr "Indeling opslaan"
+
+msgid "Restore WordPress layout"
+msgstr "WordPress-indeling herstellen"
+
+msgid "View"
+msgstr "Bekijk"
+
+msgid "New column layout"
+msgstr "Nieuwe kolomindeling"
+
+msgid "Create a new column layout and then choose which columns to display."
+msgstr "Maak een nieuwe kolomindeling en kies daarna welke kolommen je wilt tonen."
+
+msgid "Layout name"
+msgstr "Naam van de indeling"
+
+msgid "For example: Contact details"
+msgstr "Bijvoorbeeld: Contactgegevens"
+
+msgid "Create column layout"
+msgstr "Kolomindeling aanmaken"
+
+msgid "Cancel"
+msgstr "Annuleren"
+
+msgid "This name already exists."
+msgstr "Deze naam bestaat al."
+
+msgid "Name"
+msgstr "Naam"
+
+msgid "Count"
+msgstr "Aantal"
+
+msgid "Columns used"
+msgstr "Gebruikte kolommen"
+
+msgid "— Active"
+msgstr "— Actief"
+
+msgid "Activate"
+msgstr "Activeren"
+
+msgid "Duplicate"
+msgstr "Dupliceren"
+
+msgid "Rename"
+msgstr "Hernoemen"
+
+msgid "Trash"
+msgstr "Prullenbak"
+
+msgid "Restore"
+msgstr "Herstellen"
+
+msgid "Delete permanently"
+msgstr "Permanent verwijderen"
+
+msgid "Column layout"
+msgstr "Kolomindeling"
+
+msgid "New"
+msgstr "Nieuw"
+
+msgid "Delete column layout?"
+msgstr "Kolomindeling verwijderen?"
+
+msgid "Delete"
+msgstr "Verwijderen"
+
+msgid ""
+"Each layout displays its own selection of the same fields. Choose a "
+"layout to change the visible columns. A name is only an identifier; you "
+"choose the columns yourself."
+msgstr ""
+"Elke indeling toont een eigen selectie van dezelfde velden. Kies een "
+"indeling om de zichtbare kolommen te wijzigen. Een naam is alleen een "
+"herkenningslabel; je kiest de kolommen zelf."
+
+msgid "Customize Columns"
+msgstr "Kolomindeling aanpassen"
+
+msgid "Inline edit"
+msgstr "Inline bewerken"
+
+msgid "Open full editor"
+msgstr "Volledige editor openen"
+
+msgid "▶ View media"
+msgstr "▶ Bekijk media"
+
+msgid "All authors"
+msgstr "Alle auteurs"
+
+msgid "All dates"
+msgstr "Alle datums"
+
+msgid "All"
+msgstr "Alles"
+
+msgid "All "
+msgstr "Alle "
+
+msgid "Number of rows"
+msgstr "Aantal herhalingen"
+
+msgid "Presence"
+msgstr "Aanwezigheid"
+
+msgid "Address"
+msgstr "Adres"
+
+msgid "All data"
+msgstr "Alle gegevens"
+
+msgid "All names"
+msgstr "Alle namen"
+
+msgid "All subfields"
+msgstr "Alle subvelden"
+
+msgid "Count only"
+msgstr "Alleen aantal"
+
+msgid "Limited number"
+msgstr "Beperkt aantal"
+
+msgid "Edit "
+msgstr "Bewerken "
+
+msgid "Source"
+msgstr "Bron"
+
+msgid "Coordinates"
+msgstr "Coördinaten"
+
+msgid "This field type does not support inline editing."
+msgstr "Dit veldtype ondersteunt geen inline bewerking."
+
+msgid "Filter "
+msgstr "Filter "
+
+msgid "Give "
+msgstr "Geef "
+
+msgid " a new name."
+msgstr " een nieuwe naam."
+
+msgid "No available fields found."
+msgstr "Geen beschikbare velden gevonden."
+
+msgid "No sample records available."
+msgstr "Geen voorbeeldrecords beschikbaar."
+
+msgid "You changed the column layout. Continue without saving?"
+msgstr "Je hebt de kolomindeling gewijzigd. Doorgaan zonder op te slaan?"
+
+msgid "You changed the column layout. Switch post types without saving?"
+msgstr ""
+"Je hebt de kolomindeling gewijzigd. Wil je naar een ander berichttype "
+"gaan zonder deze wijzigingen op te slaan?"
+
+msgid "You changed the column layout. Switch without saving?"
+msgstr "Je hebt de kolomindeling gewijzigd. Wil je wisselen zonder op te slaan?"
+
+msgid "Clickable address"
+msgstr "Klikbaar adres"
+
+msgid "Clickable names"
+msgstr "Klikbare namen"
+
+msgid "Column width "
+msgstr "Kolombreedte "
+
+msgid "Column layout "
+msgstr "Kolomindeling "
+
+msgid " permanently delete?"
+msgstr " permanent verwijderen?"
+
+msgid "Duplicate column layout"
+msgstr "Kolomindeling dupliceren"
+
+msgid "Rename column layout"
+msgstr "Kolomindeling hernoemen"
+
+msgid "Column title "
+msgstr "Kolomtitel "
+
+msgid "Create copy"
+msgstr "Kopie aanmaken"
+
+msgid "Create a copy of "
+msgstr "Maak een kopie van "
+
+msgid ", including all columns and settings."
+msgstr ", inclusief alle kolommen en instellingen."
+
+msgid " copy"
+msgstr " kopie"
+
+msgid "Media link"
+msgstr "Medialink"
+
+msgid "Save name"
+msgstr "Naam opslaan"
+
+msgid "None"
+msgstr "Niet"
+
+msgid "Missing field: "
+msgstr "Ontbrekend veld: "
+
+msgid "Specific subfield"
+msgstr "Specifiek subveld"
+
+msgid "Subfield"
+msgstr "Subveld"
+
+msgid "Taxonomy"
+msgstr "Taxonomie"
+
+msgid "Text length"
+msgstr "Tekstlengte"
+
+msgid "Add"
+msgstr "Toevoegen"
+
+msgid "Add: "
+msgstr "Toevoegen: "
+
+msgid "Field settings require the full editor."
+msgstr "Veldinstellingen vereisen de volledige editor."
+
+msgid "Hide"
+msgstr "Verbergen"
+
+msgid "Move "
+msgstr "Verplaats "
+
+msgid "Drag or use the arrow keys"
+msgstr "Versleep of gebruik de pijltjestoetsen"
+
+msgid " with the arrow keys"
+msgstr " met de pijltjestoetsen"
+
+msgid "Drag to resize; double-click for automatic width"
+msgstr "Versleep om breedte aan te passen; dubbelklik voor automatisch"
+
+msgid "Full Editor"
+msgstr "Via editor"
+
+msgid "Full"
+msgstr "Volledig"
+
+msgid "Display"
+msgstr "Weergave"
+
+msgid "100 characters"
+msgstr "100 tekens"
+
+msgid "200 characters"
+msgstr "200 tekens"
+
+msgid "50 characters"
+msgstr "50 tekens"
+
+msgid "Editing failed."
+msgstr "Bewerken mislukt."
+
+msgid "Select terms"
+msgstr "Selecteer termen"
+
+msgid "New value"
+msgstr "Nieuwe waarde"
+
+msgid "Save"
+msgstr "Opslaan"
+
+msgid "Enter a valid value."
+msgstr "Voer een geldige waarde in."
+
+msgid "ACF field unavailable for inline editing. Use the full editor."
+msgstr ""
+"ACF-veld niet beschikbaar voor inline bewerking. Gebruik de volledige "
+"editor."
+
+msgid "Editing failed. Use the full editor."
+msgstr "Bewerken mislukt. Gebruik de volledige editor."
+
+msgid ""
+"The saved value differs. The original value was restored; use the full "
+"editor."
+msgstr ""
+"De opgeslagen waarde wijkt af. De oorspronkelijke waarde is hersteld; "
+"gebruik de volledige editor."
+
+msgid "The text is too long."
+msgstr "De tekst is te lang."
+
+msgid "The value has changed. Reopen the field."
+msgstr "De waarde is ondertussen gewijzigd. Open het veld opnieuw."
+
+msgid "The value failed ACF validation."
+msgstr "De waarde voldoet niet aan de ACF-validatie."
+
+msgid "This change may alter publication status. Use the full editor."
+msgstr ""
+"Deze wijziging kan de publicatiestatus wijzigen. Gebruik de volledige "
+"editor."
+
+msgid "This field is required."
+msgstr "Dit veld is verplicht."
+
+msgid "Use the full editor for this publication status."
+msgstr "Gebruik de volledige editor voor deze publicatiestatus."
+
+msgid "Use the full editor."
+msgstr "Gebruik de volledige editor."
+
+msgid "No editing permissions."
+msgstr "Geen bewerkingsrechten."
+
+msgid "No permission to change the author."
+msgstr "Geen rechten om de auteur te wijzigen."
+
+msgid "No permission to edit this metadata."
+msgstr "Geen rechten om dit metagegeven te wijzigen."
+
+msgid "No permission for this taxonomy."
+msgstr "Geen rechten voor deze taxonomie."
+
+msgid "The number is outside the allowed range."
+msgstr "Het getal valt buiten het toegestane bereik."
+
+msgid "Inline editing is not allowed for this field definition or column setting."
+msgstr ""
+"Inline bewerken niet toegestaan voor deze velddefinitie of "
+"kolominstelling."
+
+msgid "Invalid author."
+msgstr "Ongeldige auteur."
+
+msgid "Invalid date or time."
+msgstr "Ongeldige datum of tijd."
+
+msgid "Invalid date."
+msgstr "Ongeldige datum."
+
+msgid "Invalid term."
+msgstr "Ongeldige term."
+
+msgid "Invalid value."
+msgstr "Ongeldige waarde."
+
+msgid "Saving failed."
+msgstr "Opslaan mislukt."
+
+msgid ""
+"The saved value differs and restoration could not be confirmed. Check the"
+" field in the full editor."
+msgstr ""
+"Opslag wijkt af en herstel kon niet worden bevestigd. Controleer het veld"
+" in de volledige editor."
+
+msgid "Pods cannot process this number exactly. Nothing was saved."
+msgstr "Pods kan dit getal niet exact verwerken. Er is niets opgeslagen."
+
+msgid "Pods could not save the value."
+msgstr "Pods kon de waarde niet opslaan."
+
+msgid "Pods number validation unavailable. Use the full editor."
+msgstr "Pods-getalcontrole niet beschikbaar. Gebruik de volledige editor."
+
+msgid "Pods metadata storage unavailable. Use the full editor."
+msgstr "Pods-metaopslag niet beschikbaar. Gebruik de volledige editor."
+
+msgid "Too many decimal places for this field."
+msgstr "Te veel decimalen voor dit veld."
+
+msgid "Unable to retrieve terms."
+msgstr "Termen ophalen mislukt."
+
+msgid "Title cannot be empty."
+msgstr "Titel mag niet leeg zijn."
+
+msgid "Field is missing from the active column layout."
+msgstr "Veld ontbreekt in de actieve kolomindeling."
+
+msgid "Field definition not found for this post."
+msgstr "Velddefinitie niet gevonden voor dit bericht."
+
+msgid "Enter a valid number."
+msgstr "Voer een geldig getal in."
+
+msgid "Enter a valid HTTP or HTTPS URL."
+msgstr "Voer een geldige HTTP- of HTTPS-URL in."
+
+#, python-format
+msgid "Layout %s saved."
+msgstr "Indeling %s opgeslagen."
+
+#, python-format
+msgid "View %s"
+msgstr "Bekijk %s"
+
+#, python-format
+msgid "Column layout “%s” created."
+msgstr "Kolomindeling ‘%s’ is aangemaakt."
+
+#, python-format
+msgid ""
+"Duplicate fields in the saved layout: %s. The preview shows each field "
+"once. Saving confirms this correction."
+msgstr ""
+"Dubbele velden in de opgeslagen indeling: %s. De preview toont elk veld "
+"eenmaal. Opslaan bevestigt deze correctie."
+
+#, python-format
+msgid "Activate, view or manage column layouts for %s."
+msgstr "Activeer, bekijk of beheer de kolomindelingen voor %s."
+
+#, python-format
+msgid "Trash (%s)"
+msgstr "Prullenbak (%s)"
+
+msgid "Filter"
+msgstr "Filter"
+
+msgid "Live preview"
+msgstr "Live preview"
+
+msgid "Your fields. Your columns. Your layout."
+msgstr "Jouw velden. Jouw kolommen. Jouw indeling."
+
+#, python-format
+msgid "All %s"
+msgstr "Alle %s"
+
+#, python-format
+msgid "Enlarge image: %s"
+msgstr "Afbeelding vergroten: %s"
+
+#, python-format
+msgid "Filter %s"
+msgstr "Filter %s"
+
+
+msgid "Another user is editing this post. Try again later."
+msgstr "Een andere gebruiker bewerkt dit bericht. Probeer het later opnieuw."

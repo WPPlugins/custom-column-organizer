@@ -1,0 +1,5 @@
+/* Widths are assigned to col elements, not competing native header rules. */
+.cco-list-scroll{overflow-x:auto;max-width:100%;}
+table.cco-width-table > thead > tr > th,table.cco-width-table > tfoot > tr > th,table.cco-width-table > tbody > tr > td,table.cco-width-table > tbody > tr > th{width:auto!important;box-sizing:border-box;overflow-wrap:anywhere;}
+table.cco-width-table td img{max-width:100%;height:auto;}
+.cco-list-scroll,#cco-preview{width:100%;min-width:0;box-sizing:border-box;}
